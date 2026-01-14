@@ -23,19 +23,25 @@ public static class BetterLinearSearch
     */
     public static int Search<T>(List<T> data, T target) where T : IComparable<T>
     {
+        // Check if the list is empty
         if (data.Count == 0)
         {
+            // If it is, return -1
             return -1;
         }
 
+        // Loop through each item in the list
         for (int i = 0; i < data.Count; i++)
         {
+            // Check if the current item is equal to the target
             if (data[i].CompareTo(target) == 0)
             {
+                // If it is, return that item
                 return i;
             }
         }
 
+        // If the target is not found, return -1
         return -1;
     }
 }
